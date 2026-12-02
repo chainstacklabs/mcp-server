@@ -2,7 +2,7 @@
 name: chainstack
 description: Work with the Chainstack MCP server to manage blockchain nodes and projects. Use when deploying nodes, restricting node access with IP or origin allowlists, migrating to Chainstack from another RPC provider such as QuickNode or Alchemy, checking platform status, searching Chainstack docs, contacting the Chainstack team, or interacting with the Chainstack platform API via MCP or curl.
 metadata:
-  version: "1.7"
+  version: "1.8"
 ---
 
 # Chainstack MCP Server
@@ -36,7 +36,7 @@ Deploy **Global Nodes**: options with `node_tier` "Global" in `get_deployment_op
 - Available on all plans, including free
 
 The `node_tier` field on existing nodes can also be:
-- "Trader": regional nodes. Don't deploy new ones.
+- "Trader": regional nodes, retired on December 1, 2026. Not deployable.
 - "Dedicated": ordered from Chainstack, not through the API.
 
 ## Workflows
