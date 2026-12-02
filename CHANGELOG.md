@@ -2,6 +2,13 @@
 
 All notable changes to the Chainstack MCP server are documented here. Subscribe to this repo (Watch → Releases) to get notified.
 
+## 2026-12-02
+
+**Readable region names, and Trader Nodes retired**
+
+- Node regions now have names. `list_nodes` and `get_node` return `region_name` alongside `region`, and `get_deployment_options` names the Global regions: `global1` is "Worldwide — Chainstack Global Network", `global2` is "Worldwide — Chainstack Partner Network".
+- Trader Nodes retired on December 1, 2026 and are no longer offered as a deploy target. `node_tier` still reports "Trader" for nodes you already have (skill v1.8).
+
 ## 2026-10-26
 
 **Dedicated Nodes labeled correctly, deploys go to Global Nodes**
