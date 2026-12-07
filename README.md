@@ -2,7 +2,7 @@
 
 The Chainstack MCP server gives AI agents direct access to the Chainstack platform — deploy blockchain nodes, search documentation, and check platform status from any coding environment.
 
-**Live at [`mcp.chainstack.com`](https://mcp.chainstack.com/?utm_source=github&utm_medium=referral&utm_campaign=mcp-server)**
+**Live at [`mcp.chainstack.com`](https://mcp.chainstack.com)**
 
 ## Quick start
 
@@ -80,6 +80,6 @@ Use [Issues](https://github.com/chainstacklabs/mcp-server/issues) to:
 
 ## Links
 
-- [Discovery page](https://mcp.chainstack.com/?utm_source=github&utm_medium=referral&utm_campaign=mcp-server) — agent-readable onboarding
-- [Skill file](https://mcp.chainstack.com/skill?utm_source=github&utm_medium=referral&utm_campaign=mcp-server) — for on-demand usage
+- [Discovery page](https://mcp.chainstack.com/) — agent-readable onboarding
+- [Skill file](https://mcp.chainstack.com/skill) — for on-demand usage
 - [Documentation](https://docs.chainstack.com/docs/chainstack-mcp-server?utm_source=github&utm_medium=referral&utm_campaign=mcp-server)
