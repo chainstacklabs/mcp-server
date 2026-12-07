@@ -23,7 +23,7 @@ The agent will fetch the onboarding page and walk you through setup. Works with 
 - `contact_chainstack` — send a message to Chainstack (sales, support, or general questions)
 - `get_chainstack_pricing` — live pricing snapshot: plan tiers, feature matrix, add-ons, and the per-chain dedicated-node catalog
 
-**API key required** ([create a Chainstack account](https://console.chainstack.com/sign-up?utm_source=github&utm_medium=referral&utm_campaign=mcp-server), then [get an API key](https://console.chainstack.com/user/settings/api-keys?utm_source=github&utm_medium=referral&utm_campaign=mcp-server)):
+**API key required** ([get one here](https://console.chainstack.com/user/settings/api-keys?utm_source=github&utm_medium=referral&utm_campaign=mcp-server)):
 - `get_organization`, `list_projects`, `create_project`, `get_project`, `update_project`, `delete_project`
 - `list_nodes`, `get_node`, `create_node`, `update_node`, `delete_node`, `get_deployment_options`
 - `list_node_access_rules`, `create_node_access_rule`, `update_node_access_rule`, `delete_node_access_rule`, `set_node_access_rules_status` — restrict a Global Node to allowed IP addresses or origins
