@@ -2,6 +2,17 @@
 
 All notable changes to the Chainstack MCP server are documented here. Subscribe to this repo (Watch → Releases) to get notified.
 
+## 2026-12-27
+
+**Support for the 2026-07-28 MCP protocol, and `contact_chainstack` removed**
+
+- The server now works with clients that use the 2026-07-28 version of the MCP protocol, which has no sessions. Clients on earlier versions keep working, and you don't need to change your setup.
+- `contact_chainstack` is removed. Your agent now gives you the right link and offers to draft the message for you:
+  - Support: https://support.chainstack.com/hc/en-us/requests/new
+  - Sales and custom requests: https://chainstack.com/contact/
+  - Feature requests: https://ideas.chainstack.com, or [an issue in this repo](https://github.com/chainstacklabs/mcp-server/issues/new) for the MCP server
+- If you installed the skill, update it: earlier versions still tell your agent to call the removed tool (skill v1.9).
+
 ## 2026-12-02
 
 **Readable region names, and Trader Nodes retired**
