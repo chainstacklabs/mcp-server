@@ -1,8 +1,8 @@
 ---
 name: chainstack
-description: Work with the Chainstack MCP server to manage blockchain nodes and projects. Use when deploying nodes, restricting node access with IP or origin allowlists, migrating to Chainstack from another RPC provider such as QuickNode or Alchemy, checking platform status, searching Chainstack docs, contacting the Chainstack team, or interacting with the Chainstack platform API via MCP or curl.
+description: Work with the Chainstack MCP server to manage blockchain nodes and projects. Use when deploying nodes, restricting node access with IP or origin allowlists, migrating to Chainstack from another RPC provider such as QuickNode or Alchemy, checking platform status, searching Chainstack docs, or interacting with the Chainstack platform API via MCP or curl.
 metadata:
-  version: "1.8"
+  version: "1.9"
 ---
 
 # Chainstack MCP Server
@@ -17,7 +17,6 @@ The server has two tiers of access from the same endpoint.
 - `search_docs` — search Chainstack documentation
 - `get_doc_page` — get full content of a documentation page
 - `get_platform_status` — check platform status, incidents, maintenances
-- `contact_chainstack` — submit a message to Chainstack's team (sales, support, general)
 - `get_chainstack_pricing` — live pricing snapshot (plan tiers, feature matrix, add-ons, dedicated-node catalog)
 
 **API key required** (pass `Bearer <chainstack-api-key>`):
@@ -123,27 +122,21 @@ user has both a browser app and a backend calling the same node, suggest a separ
 for each: origin rules on the browser one, IP rules on the backend one.
 
 If correctly configured rules still return 403, it's a support case, not a config fix —
-offer `contact_chainstack` with `category="support"`.
+point the user to https://support.chainstack.com/hc/en-us/requests/new.
 
 ### Contact Chainstack
 
-Call `contact_chainstack(message, category, email, name)` to submit a message to Chainstack's team. The tool posts to HubSpot (same form as chainstack.com/contact/).
+No tool sends a message to Chainstack. Give the user the right link:
 
-- `category`: one of `sales` (pricing, quotes, upgrades), `support` (errors, bugs, how-to), or `general` (everything else). Default: `general`. For feature requests, point users to https://ideas.chainstack.com (product) or https://github.com/chainstacklabs/mcp-server/issues/new (MCP server) instead.
-- `email` and `name` are required — ask the user if you don't have them.
-- Compose a detailed message with the user's context (plan, chains, errors, use case) so the team can route and reply efficiently.
-- Always confirm with the user before submitting — messages go to Chainstack's CRM.
-- If the MCP client is configured with an API key, the submission is automatically enriched with the user's org info.
-- Rate-limited to 20 submissions per hour. For urgent issues, point users to https://support.chainstack.com/hc/en-us/requests/new to file a support ticket.
+- **Support** (errors, bugs, how-to): https://support.chainstack.com/hc/en-us/requests/new
+- **Sales and custom requests** (quotes, Enterprise plan, custom SLAs, and node
+  customizations such as transaction pool settings, gas caps, custom EVM tracers,
+  resource scaling, private networking): https://chainstack.com/contact/
+- **Feature requests**: https://ideas.chainstack.com (product) or
+  https://github.com/chainstacklabs/mcp-server/issues/new (MCP server)
 
-No API key required, but enrichment is richer with one.
-
-**Tip:** If the user hits a limit of what self-serve can do — node customizations
-(transaction pool settings, gas caps, custom EVM tracers, resource scaling, private
-networking), Enterprise plan inquiries, custom SLAs — use `contact_chainstack` with
-`category="sales"` to submit the request. Include what they need and why. Chainstack's
-team is open to customizations beyond what's listed in the docs; they explicitly say
-"feel free to check with us for any additional customization."
+Offer to draft the message for the user to paste: what they're building, their plan and
+usage, what they need and why. Leave out API keys, private keys, and endpoint URLs.
 
 ### Request testnet funds
 
