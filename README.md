@@ -1,4 +1,6 @@
 # Chainstack MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chainstacklabs-mcp-server-c055e633/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chainstacklabs-mcp-server-c055e633)
+
 
 The Chainstack MCP server gives AI agents direct access to the Chainstack platform — deploy blockchain nodes, search documentation, and check platform status from any coding environment.
 
